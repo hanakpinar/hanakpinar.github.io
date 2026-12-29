@@ -1,7 +1,7 @@
 @font-face { font-family: Rammetto; src: url(RammettoOne-Regular.ttf); font-display: swap; }
 :root { color-scheme: light; --mavi: #1f4fe0; --pembe: #d92a5a; --sari: #ffd23f; --murekkep: #1c1a2b; --kareli: repeating-linear-gradient(90deg, #ffffff14 0 34px, #0000 34px 68px), repeating-linear-gradient(0deg, #ffffff14 0 34px, #0000 34px 68px); }
 * { box-sizing: border-box; min-width: 0; margin: 0; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; }
 body { background: #fff; color: var(--murekkep); font: 17px/1.6 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow-x: clip; }
 a { color: var(--mavi); text-underline-offset: 3px; overflow-wrap: anywhere; }
 :focus-visible { outline: 3px solid var(--sari); outline-offset: 3px; border-radius: 8px; }
@@ -32,6 +32,10 @@ h3 { font-size: 19px; line-height: 1.35; font-weight: 800; margin-bottom: 4px; }
 .metin li { margin-bottom: 8px; }
 .kisaca { background: var(--sari); border: solid var(--murekkep); border-width: 4px 4px 10px; border-radius: 24px; padding: 24px 26px 14px; }
 .kisaca h2 { margin-top: 0; }
+.bildir { max-width: 44em; margin-top: 56px; padding-bottom: 26px; scroll-margin-top: 20px; }
+.bildir p, .bildir ul { margin-top: 12px; }
+.bildir ul { padding-left: 22px; }
+.bildir .dugme { background: #fff; margin-top: 18px; }
 table { width: 100%; border-collapse: collapse; margin: 6px 0 20px; font-size: 16px; line-height: 1.5; }
 th, td { text-align: left; vertical-align: top; padding: 12px 18px 12px 0; border-bottom: 2px solid #e5e3ee; }
 th { font-weight: 800; }
@@ -48,4 +52,3 @@ footer a { color: var(--sari); }
   .sorular { grid-template-columns: minmax(0, 1fr); gap: 26px; }
   .kisaca { padding: 20px 20px 8px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
